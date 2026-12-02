@@ -1,0 +1,35 @@
+{
+  "schema": "facade-safe-frame/v1",
+  "screens": [
+    {
+      "id": "west-wall",
+      "size_px": [1280, 720],
+      "mode": "contain",
+      "object_position_bp": [5000, 5000],
+      "safe_margin_px": [36, 64, 36, 64],
+      "occlusions": []
+    },
+    {
+      "id": "east-wall",
+      "size_px": [720, 720],
+      "mode": "cover",
+      "object_position_bp": [5000, 5000],
+      "safe_margin_px": [48, 60, 48, 60],
+      "occlusions": [
+        {"id": "mock-column", "rect_px": [505, 190, 55, 180]},
+        {"id": "mock-baffle", "rect_px": [530, 260, 45, 150]}
+      ]
+    }
+  ],
+  "cues": [
+    {
+      "id": "welcome",
+      "size_px": [1920, 1080],
+      "regions": [
+        {"id": "welcome-title", "kind": "text", "rect_px": [590, 310, 650, 210]},
+        {"id": "corner-credit", "kind": "text", "rect_px": [75, 160, 400, 110]},
+        {"id": "confetti", "kind": "decorative", "rect_px": [1560, 420, 260, 220]}
+      ]
+    }
+  ]
+}
